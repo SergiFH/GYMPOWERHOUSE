@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>👤 Clientes</h2>
+
+<div class="container">
+
+<input id="nombre" placeholder="Nombre">
+<input id="telefono" placeholder="Teléfono">
+
+<button onclick="guardarCliente()">Guardar</button>
+
+<h3>Lista</h3>
+<ul id="lista"></ul>
+
+<button onclick="location.href='index.html'">⬅ Volver</button>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
